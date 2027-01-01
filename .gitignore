@@ -1,0 +1,11 @@
+# 个人素材与大文件由 scripts/fetch_assets.py 拉取，不进 Git
+assets/refs/*
+assets/tail/*
+assets/models/*
+!assets/refs/.gitkeep
+!assets/tail/.gitkeep
+!assets/models/.gitkeep
+__pycache__/
+*.pyc
+.DS_Store
+过程资料/

@@ -1,0 +1,27 @@
+{
+  "title": "",
+  "version": "v1",
+  "video_task_id": "",
+  "video_name": "",
+  "model": "seedance_2.0_fast",
+  "duration": 15,
+  "ratio": "9:16",
+  "resolution": "720p",
+  "status": "submitted",
+  "raw_url": "",
+  "raw_qc": {
+    "pass": false,
+    "issues": [],
+    "blink_candidates": [],
+    "ship": "",
+    "gesture": "",
+    "badge": ""
+  },
+  "final_local": "",
+  "final_duration": null,
+  "final_frames": null,
+  "feishu_file_token": "",
+  "feishu_file_url": "",
+  "ocr_check": "",
+  "status_final": "packaged_delivered"
+}

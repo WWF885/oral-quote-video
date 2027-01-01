@@ -1,0 +1,7 @@
+interface:
+  display_name: "口播金句视频"
+  short_description: "按王文锋固定形象生成、核验、包装并归档15秒口播金句视频"
+  default_prompt: "使用 $oral-quote-video 帮我完成……"
+
+policy:
+  allow_implicit_invocation: true
