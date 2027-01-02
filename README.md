@@ -1,3 +1,5 @@
+> **本 Skill 已更名为 [wwf-oral-quote-video](https://github.com/WWF885/wwf-oral-quote-video)，版本 v1.2.0（含 editorial-v1 封面模板）。本仓库仅保留为历史版本，请使用新仓库。**
+
 # 口播金句视频（oral-quote-video）
 
 当前版本：**v1.1.0**（2027-01-02）｜封面模板：**editorial-v1（杂志刊头·下置标题）**
