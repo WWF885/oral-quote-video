@@ -31,7 +31,7 @@
 | 项 | 路径 |
 |---|---|
 | 眨眼模型 | `assets/models/face_landmarker.task`（MediaPipe FaceLandmarker） |
-| 封面字体 | `/usr/share/fonts/opentype/noto/NotoSansCJK-Black.ttc`（index 2） |
+| 封面字体 | Black：`/usr/share/fonts/opentype/noto/NotoSansCJK-Black.ttc`（index 2，150px 主标题）；Medium：`/usr/share/fonts/opentype/noto/NotoSansCJK-Medium.ttc`（index 2，刊头/日期/英文副标） |
 | 视频处理 | `ffmpeg` / `ffprobe` |
 | 图片处理 | Python `PIL`、`opencv-python`、`numpy` |
 | MediaKit | `mediakit-cli video video-ocr` / `erase-video-subtitle-pro` / `shared query-task` |

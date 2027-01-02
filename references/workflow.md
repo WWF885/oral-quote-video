@@ -5,9 +5,9 @@
 
 ## 0. 内容先行确认（硬门槛）
 
-1. 根据用户主题先拟 **2 行封面标题**（每行≤4字）＋ **约 70 字口播文案**（60–80字，口语短句、结尾有行动/祝福）。
-2. 两样一起发给用户确认，可各给 1–3 个候选；未得到明确确认前，不提交视频生成、不占额度。
-3. 用户确认后把最终标题与逐字稿写入 `过程资料/文案.txt`，再进入建档与生成。
+1. 根据用户主题先拟 **2 行封面标题**（每行≤4字）＋ **1 行全大写英文副标**（3–6 个英文词，如 `KEEP MOVING FORWARD WITH PASSION`）＋ **约 70 字口播文案**（60–80字，口语短句、结尾有行动/祝福）。
+2. 三样一起发给用户确认，可各给候选；未得到明确确认前，不提交视频生成、不占额度。
+3. 用户确认后把最终标题、英文副标与逐字稿写入 `过程资料/文案.txt`，再进入建档与生成。
 
 ## 1. 建档
 
@@ -105,19 +105,22 @@ python3 scripts/compose_clean.py --raw 过程资料/raw_v1.mp4 \
 
 5. 对 `clean1.mp4` 再跑 OCR 并抽帧看水印区：不得再出现 `豆包AI生成`、残字（如“豆”）或 `Subtitle`。
 
-## 7. 封面
+## 7. 封面（editorial-v1 杂志刊头·下置标题）
 
-1. 从 `clean1.mp4` 取一帧表情自然、眼睛睁开、嘴部自然的画面作底图（通常最后一帧或用户指定帧）。
-2. 标题用第 0 步用户确认的 2 行；用户指定标题则照排，不擅自改字。
+1. 从 `clean1.mp4` 取一帧表情自然、眼睛睁开、嘴部自然、人脸位于画面上半部的画面作底图（通常最后一帧或用户指定帧）；底图必须无水印。
+2. 标题用第 0 步用户确认的 2 行中文标题＋全大写英文副标；用户指定标题则照排，不擅自改字。
 3. 生成封面：
 
 ```bash
 python3 scripts/make_cover.py --frame 过程资料/frame_cover.jpg \
-  --line1 "<上行>" --line2 "<下行>" --out 过程资料/cover.png \
-  --title-layer 过程资料/title_layer.png
+  --line1 "<上行>" --line2 "<下行>" \
+  --english "<全大写英文副标>" \
+  --date 2027.01.02 \
+  --out 过程资料/cover.png --title-layer 过程资料/title_layer.png
 ```
 
-4. 规范见 `references/cover-style.md`：思源黑体 Black 150px、行距 18px、白/金 `#E8C36A`、阴影、底边 ≤766、1 秒 24 帧。
+4. 规范见 `references/cover-style.md`：思源黑体 Black 150px、行距 18px、白/金 `#E8C36A`、阴影；标题文字块顶边 y=780（不挡脸）；顶部刊头＋日期 y=44、金线 y=82；底部深蓝渐变衬底 y=640–1200；y=1143 短金线＋y≈1164 英文副标；封面 1 秒 24 帧。
+5. 检查脚本输出：`template=editorial-v1`、`title_top=780`、`title_bottom<=1135`、每行 `title_width<=640`、人脸无遮挡。
 
 ## 8. 固定片尾
 
@@ -138,7 +141,7 @@ python3 scripts/build_final.py --clean 过程资料/clean1.mp4 \
 
 ## 10. 成片复核、归档、交付
 
-1. 成片 OCR Detailed：只允许封面标题、工牌自身文字、海峡号 CSF 标识、片尾图文字；不得有 `豆包AI生成`、残字，不得有 `Subtitle`。
+1. 成片 OCR Detailed：只允许封面标题、顶部刊头/日期、英文副标、工牌自身文字、海峡号 CSF 标识、片尾图文字；不得有 `豆包AI生成`、残字，不得有 `Subtitle`。
 2. 运行 `scripts/verify_final.py final.mp4 --ocr-json ocr_final_result.json`，必须 `ok: true`。
 3. 复制到 `最终成果/<YYMMDD>_<标题>_竖屏_15s.mp4`，封面复制为 `最终成果/<YYMMDD>_<标题>_封面.png`。
 4. 按 `references/archive-delivery.md` 上传飞书「🤓金句口播」并交付 `RichMediaCard`。
