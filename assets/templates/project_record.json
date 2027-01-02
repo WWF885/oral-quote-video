@@ -4,7 +4,10 @@
   "theme": "",
   "script": "",
   "cover_title": ["", ""],
-  "scene": "平潭海峡号客轮码头+海中央海峡号",
-  "outfit": "深蓝色休闲西装外套、白色圆领T恤",
+  "content_confirmed": false,
+  "mode": "ship",
+  "sleeve": "long",
+  "scene": "海中央海峡号＋纯海面晨光",
+  "outfit": "浅灰色休闲西装外套、内搭白色圆领T恤",
   "status": "created"
 }

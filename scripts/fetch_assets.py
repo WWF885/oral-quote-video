@@ -16,6 +16,7 @@ ASSETS = {
     "assets/refs/person_02_front.jpg": "https://aka.doubaocdn.com/s/HCuyYPUUU4",
     "assets/refs/person_03_side_close.jpg": "https://aka.doubaocdn.com/s/e7OIa9LtDl",
     "assets/refs/person_04_front_close.jpg": "https://aka.doubaocdn.com/s/jI46rrCPN6",
+    "assets/refs/body_shape.png": "https://aka.doubaocdn.com/s/GRZqhk45f1",
     "assets/refs/badge_front_2026.png": "https://aka.doubaocdn.com/s/HZnfdBPN9b",
     "assets/refs/badge_02_silver.jpg": "https://aka.doubaocdn.com/s/9mfN9hJK1r",
     "assets/refs/watch_side.jpg": "https://aka.doubaocdn.com/s/60vcpxyUWl",
