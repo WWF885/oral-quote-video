@@ -25,6 +25,7 @@
 
 - 固定文件夹：「🤓金句口播」，folder_token `ZE6kfO8PmlpDNUdgHPsc7Dk8n7b`。
 - 上传前确认目标文件不存在同名文件；避免重复上传。
+- 如果同名旧成片已存在，优先用 `--file-token <旧file_token>` 覆盖上传，保留同一条链接，避免产生重复文件。
 - 上传后把 `data.file_token`、`data.url` 记入 `任务记录`。
 
 ```bash
@@ -59,18 +60,19 @@ lark-cli drive +upload --as user \
 
 ## 4. 任务记录更新
 
-按 `C:\Users\Administrator\AppData\Local\DoubaoWork\User Data\Profile 25\.doubaowork\agent_mode\workspace\.user_skills\oral-quote-video\references\workflow.md` 的任务记录模板更新：
+按 `assets/templates/task_record.json` 模板更新：
 
 ```json
 {
   "status": "packaged_delivered",
-  "task_id": "<Seedance task_id>",
+  "video_task_id": "<Seedance task_id>",
   "feishu_file_token": "<飞书 file_token>",
   "feishu_file_url": "<飞书链接>",
-  "final_path": "最终成果/<YYMMDD>_<标题>_竖屏_15s.mp4",
-  "cover_path": "最终成果/<YYMMDD>_<标题>_封面.png",
+  "final_local": "最终成果/<YYMMDD>_<标题>_竖屏_15s.mp4",
+  "cover_local": "最终成果/<YYMMDD>_<标题>_封面.png",
   "ocr_check": "成片 OCR 仅封面标题+船身字+片尾字，无豆包AI生成、无Subtitle",
-  "verify": {"ok": true, "duration": 17.042, "frames": 409}
+  "final_duration": 17.042,
+  "final_frames": 409
 }
 ```
 
